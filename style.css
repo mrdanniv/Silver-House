@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", system-ui, sans-serif;
+  background-color: rgb(149, 146, 146);
+  color: white;
+  line-height: 1.6;
+}
+ul {
+  list-style: none;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background: white;
+  flex-wrap: wrap;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+.components ul {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.components a {
+  text-decoration: none;
+  color: #4b4e54;
+  font-weight: 500;
+  font-size: 1.05rem;
+  transition: color 0.25s ease;
+}
+
+.components a:hover {
+  color: #010102;
+}
+
+.center img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  max-width: 1400px;
+  margin: 30px auto 80px;
+  padding: 0 5%;
+}
+
+.containter {
+  background: white;
+  padding: 50px 45px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.09);
+}
+
+.containter h2 {
+  font-family: "Playfair Display", serif;
+  color: grey;
+  font-size: 2.6rem;
+  margin-bottom: 1.6rem;
+  line-height: 1.2;
+}
+.containter p {
+  color: grey;
+  margin-bottom: 1.5rem;
+  line-height: 1.2;
+}
+
+.content-right {
+  background: white;
+  /* border-radius: 15px; */
+  padding: 40px 32px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.09);
+  align-self: flex-start;
+}
+
+.content-right h3 {
+  font-family: "Playfair Display", serif;
+  color: grey;
+  font-size: 1.9rem;
+  margin-bottom: 1.3rem;
+}
+
+.content-right p {
+  color: grey;
+  margin-bottom: 0.8rem;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.contact {
+  background: white;
+  color: grey;
+  /* position: absolute; */
+  padding: 40px 32px;
+  /* left: 67%; */
+  display: grid;
+  /* grid-template-columns: 2fr 1fr; */
+  box-shadow: 40px 40px 40px rgba(0, 0, 0, 0.09);
+  flex-direction: column;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.footer {
+  background: #4b4e54;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imageSilverHouse img {
+  height: 90px;
+  width: auto;
+  filter: brightness(0) invert(1);
+  opacity: 0.75;
+}

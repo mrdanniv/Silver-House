@@ -1,0 +1,30 @@
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  /* .contact p{
+    grid-template-columns: 1fr;
+  } */
+}
+
+@media (max-width: 600px) {
+  .components ul {
+    gap: 16px;
+  }
+  .components a {
+    font-size: 0.9rem;
+  }
+  .containter {
+    padding: 30px 24px;
+  }
+  .containter h2 {
+    font-size: 1.8rem;
+  }
+  .containter p {
+    font-size: 1rem;
+  }
+  .content-right {
+    padding: 28px 24px;
+  }
+}
